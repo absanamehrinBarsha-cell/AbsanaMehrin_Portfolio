@@ -55,7 +55,7 @@ header{
 
 .navbar a{
     text-decoration:none;
-    color:var(--text);
+    color:#4f46e5;
     font-weight:500;
     transition:.3s;
 }
@@ -110,10 +110,11 @@ header{
     color:var(--text-light);
 }
 
-.hero-buttons{
+.menu-buttons{
     display:flex;
     gap:15px;
     margin-top:30px;
+    flex-wrap:wrap;
 }
 
 .btn{
@@ -177,7 +178,8 @@ section h2 i{
     margin-right:10px;
 }
 .card{
-    background:white;
+    background:#161616;
+    border:1px solid #2a2a2a;
     padding:30px;
     border-radius:20px;
     box-shadow:
@@ -190,16 +192,15 @@ section h2 i{
 }
  
 .projectStructure{
-    display: flex;
-    grid-template-columns:
-    repeat(auto-fit,minmax(280px,1fr));
-
+    display:flex;
     gap:25px;
+    flex-wrap:wrap;
 }
 
 .project-card{
-    flex: 1;
-    background:white;
+    flex:1 1 300px;
+    background:#161616;
+    border:1px solid #2a2a2a;
     padding:25px;
     border-radius:20px;
     box-shadow:
@@ -279,31 +280,46 @@ footer{
 }
 
 @media(max-width:768px){
-    .hero{
-        flex-direction:column-reverse;
-        text-align:center;
-        padding-top:50px;
-    }
 
-    .hero-text h1{
+    .menu{
+        flex-direction:column;
+        text-align:center;
+        gap:30px;
+        padding-top:40px;
+        min-height:auto;
+    }
+    .menu-text{
+        width:100%;
+    }
+    .menu-text h1{
         font-size:3rem;
     }
-
+    .menu-text h2{
+        height:auto;
+    }
     .description{
         margin:auto;
     }
-
-    .hero-buttons{
+    .profile-image img{
+        width:220px;
+        height:220px;
+    }
+    .menu-buttons{
         justify-content:center;
     }
-
+    .projectStructure{
+        flex-direction:column;
+    }
     .navbar{
         flex-direction:column;
-        gap:15px;
+        gap:10px;
     }
-
     .navbar ul{
         flex-wrap:wrap;
         justify-content:center;
+        gap:15px;
+    }
+    section{
+        padding:60px 0;
     }
 }
